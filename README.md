@@ -1,3 +1,7 @@
+![Boardwalk Shred](assets/banner.svg)
+
+**▶ [Play free](https://games.sensicode99.com/boardwalk-shred/)** · 📱 Mobile ready · [All SensiCode99 games](https://games.sensicode99.com)
+
 # 🛹 Boardwalk Shred
 
 An original free-movement skateboarding game on a Jersey Shore boardwalk.
